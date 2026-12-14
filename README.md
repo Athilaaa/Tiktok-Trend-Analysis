@@ -30,13 +30,13 @@ We fine-tune a **DistilBERT transformer** with a multimodal fusion architecture 
 
 ### Step 1 — Clone the repo
 ```bash
-git clone https://github.com/athilalala/506-Tiktok-Trend-Analysis
-cd 506-Tiktok-Trend-Analysis
+git clone https://github.com/Athilaaa/Tiktok-Trend-Analysis
+cd Tiktok-Trend-Analysis
 ```
 
 ### Step 2 — Get the datasets
 
-Both datasets are already included in this repository under `data/`. If you have cloned the repo, they are already there — skip to Step 3.
+Download both files from the Kaggle links below and put them in a folder named data/.
 
 If you prefer to download directly from Kaggle:
 
